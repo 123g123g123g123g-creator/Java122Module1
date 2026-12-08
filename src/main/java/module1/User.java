@@ -65,7 +65,7 @@ class UserInfo{
     public String getPass() {
         return pass;
     }
-
+    //1
     public void setPass(String pass) {
         this.pass = pass;
     }
